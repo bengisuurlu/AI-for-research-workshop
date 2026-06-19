@@ -1,0 +1,7 @@
+data/results.csv
+.claude/
+6a353f2dc096ab72fb2de489/
+.DS_Store
+.obsidian/
+__pycache__/
+*.pyc
